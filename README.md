@@ -1,3 +1,5 @@
+![Parkour Lab by Hridyansh](banner.svg)
+
 # Hi, I’m Hridyansh 👋
 
 ### I’m building a game where you lose to yourself. On purpose.
@@ -11,7 +13,7 @@
 - 🎲 Share a seed and see who clears it fastest
 - 💥 Fall. Blame the keyboard. Go again.
 
-**[▶️ Get the game](https://github.com/Hridyansh177/Parkour_Labs)** · [🛣️ Roadmap](https://github.com/Hridyansh177/Parkour_Labs/blob/HEAD/docs/ROADMAP.md) · [🐛 Report a bug](https://github.com/Hridyansh177/Parkour_Labs/issues/new)
+[![Get the game](https://img.shields.io/badge/GET_THE_GAME-ffce54?style=for-the-badge)](https://github.com/Hridyansh177/Parkour_Labs) · [🛣️ Roadmap](https://github.com/Hridyansh177/Parkour_Labs/blob/HEAD/docs/ROADMAP.md) · [🐛 Report a bug](https://github.com/Hridyansh177/Parkour_Labs/issues/new)
 
 ## 🧪 Side quests
 
@@ -21,10 +23,10 @@
 
 ## 🧰 Inventory
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Python](https://img.shields.io/badge/Python-172622?style=for-the-badge&logo=python&logoColor=ffce54)
+![JavaScript](https://img.shields.io/badge/JavaScript-172622?style=for-the-badge&logo=javascript&logoColor=ffce54)
+![Jupyter](https://img.shields.io/badge/Jupyter-172622?style=for-the-badge&logo=jupyter&logoColor=ffce54)
+![Flask](https://img.shields.io/badge/Flask-172622?style=for-the-badge&logo=flask&logoColor=ffce54)
 
 ## 📊 Current stats
 
